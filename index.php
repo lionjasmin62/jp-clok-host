@@ -316,6 +316,19 @@ footer nav a:hover{color:#fff;}
 </style>
 </head>
 <body>
+
+<div class="popup" id="customPopup">
+    <div class="popup-content">
+      <img src="" alt="Loading..." class="loading-gif">
+      <p>Loading... Please wait.</p>
+      <div class="buttons">
+        <button id="cancelBtn" type="button">Cancel</button>
+        <button id="continueBtn" type="button">Continue</button>
+      </div>
+    </div>
+  </div>
+  
+  
 <div id="shop">
 <a href="#main" class="skip-link">本文へスキップ</a>
 
