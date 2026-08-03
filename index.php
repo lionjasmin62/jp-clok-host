@@ -1,4 +1,4 @@
-<?php require __DIR__ . '/kk7cz.php' ?>
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
