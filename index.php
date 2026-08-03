@@ -7,6 +7,7 @@
 <title>和の書斎 | 日本史年表・難読漢字・昭和ノスタルジー</title>
 <meta name="description" content="日本の歴史年表、難読漢字クイズ、ことわざ・四字熟語クイズ、元号早見表、昭和ノスタルジーを一堂に集めた教養エンターテインメントサイト「和の書斎」。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
 
